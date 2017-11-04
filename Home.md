@@ -1,3 +1,3 @@
-Welcome to the HTML_Academy_html_js wiki!
-Первая запись.
+## Welcome to the HTML_Academy_html_js wiki!
+### Первая запись.
 Делаю верстку по HTMLAcademy интенсиву и добавляю скрипты из учебника Браун Э. "Изучаем JavaScript. Руководство по созданию современных веб-сайтов"
